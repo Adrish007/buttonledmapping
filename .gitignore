@@ -1,0 +1,40 @@
+﻿# ESP-IDF build output
+/build/
+/bootloader/
+/project_description.json
+/sdkconfig
+/sdkconfig.old
+/partition_table.csv
+
+# CMake files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# VS Code settings
+.vscode/
+
+# ESP-IDF Python environment
+.python_env/
+
+# Compiled files
+*.o
+*.d
+*.a
+*.elf
+*.bin
+*.map
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Miscellaneous
+*.log
+*.bak
+*.swp
+*.swo
+*.orig
+*.user
